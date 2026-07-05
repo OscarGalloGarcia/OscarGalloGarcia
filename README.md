@@ -137,16 +137,11 @@ Agent orchestration platform using MCP to connect CRMs, databases and cloud serv
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=OscarGalloGarcia&show_icons=true&include_all_commits=true&rank_icon=github"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OscarGalloGarcia&layout=compact"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=OscarGalloGarcia"/>
 
 </p>
 
 <p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=OscarGalloGarcia"/>
-
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OscarGalloGarcia&theme=tokyonight)
 
