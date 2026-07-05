@@ -158,3 +158,7 @@ Agent orchestration platform using MCP to connect CRMs, databases and cloud serv
 ---
 
 > Building AI that solves real business problems.
+
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OscarGalloGarcia&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=OscarGalloGarcia&theme=tokyonight&utcOffset=-6)
