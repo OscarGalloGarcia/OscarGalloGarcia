@@ -161,4 +161,4 @@ Agent orchestration platform using MCP to connect CRMs, databases and cloud serv
 
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OscarGalloGarcia&theme=tokyonight)
-![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=OscarGalloGarcia&theme=tokyonight&utcOffset=-6)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=OscarGalloGarcia&theme=tokyo-night)
