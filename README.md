@@ -149,6 +149,10 @@ Agent orchestration platform using MCP to connect CRMs, databases and cloud serv
 
 </p>
 
+
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OscarGalloGarcia&theme=tokyonight)
+
 ---
 
 ## Let's Connect
@@ -158,6 +162,3 @@ Agent orchestration platform using MCP to connect CRMs, databases and cloud serv
 ---
 
 > Building AI that solves real business problems.
-
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OscarGalloGarcia&theme=tokyonight)
