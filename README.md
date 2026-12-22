@@ -6,7 +6,7 @@
 
 As a consultant, I start from the client's problem and deliver the solution myself. Today I work directly on our clients' problems, propose the solution and show results in sessions with their executives, across industries.
 
-Currently pursuing an **M.Sc. in Artificial Intelligence** at Universidad de Guadalajara.
+**M.Sc. in Artificial Intelligence**, Universidad de Guadalajara.
 
 ---
 
@@ -18,7 +18,7 @@ Multi-agent systems, RAG, MCP servers and human-in-the-loop workflows, connected
 | --- | --- |
 | ☁️ **Azure** | Azure AI Foundry, Azure OpenAI, Azure DevOps CI/CD, Azure Policy. Azure AI Fundamentals (AI-900) certified. |
 | ☁️ **AWS** | Agentic AI systems on AWS Bedrock, from prototype to production. |
-| 🎓 **M.Sc. in Artificial Intelligence** | Universidad de Guadalajara, in progress. Deep Learning, MLOps, LLM fine-tuning and quantization. |
+| 🎓 **M.Sc. in Artificial Intelligence** | Universidad de Guadalajara. Deep Learning, MLOps, LLM fine-tuning and quantization. |
 
 ---
 
@@ -61,7 +61,7 @@ Multi-agent systems, RAG, MCP servers and human-in-the-loop workflows, connected
 const oscar = {
     role: "Sr AI Engineer · Consultant",
 
-    education: "M.Sc. Artificial Intelligence (in progress)",
+    education: "M.Sc. Artificial Intelligence",
 
     specialization: [
         "Agentic AI Systems",
